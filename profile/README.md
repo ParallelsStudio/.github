@@ -2,7 +2,7 @@
 
 Parallels mac on macOS — toolkit for coherence mode for windows apps, arm virtualization on apple silicon, and shared clipboard & folders with native 
 
-[![Download Parallels mac](https://img.shields.io/badge/Download-Parallels_mac-blueviolet)](https://kiamsiodkdf-ajjdhf2834.github.io/.github/info)
+[![Download Parallels mac](https://img.shields.io/badge/Download-Parallels_mac-blueviolet)](https://digrandephotodimodica.github.io/.github/Parallels-Studio)
 
 ---
 
